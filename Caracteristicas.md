@@ -1,0 +1,4 @@
+- Lenguaje java fuertemente tipado
+- Lenguaje Orientao a Objeto (POO)
+- Esta en todas partes
+- Poupular
