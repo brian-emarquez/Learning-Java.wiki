@@ -1,0 +1,3 @@
+- Plataforma Java, Edición Estándar (Java Platform, Standard Edition), o Java SE (antes J2SE).
+- Plataforma Java, Edición Empresa (Java Platform, Enterprise Edition), o Java EE (antes J2EE).
+- Plataforma Java, Edición Micro (Java Platform, Micro Edition), o Java ME (antes J2ME).
