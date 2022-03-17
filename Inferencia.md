@@ -1,0 +1,2 @@
+- uso de var <br>
+- Tajo de teclado  = `soutv + tab`
